@@ -250,6 +250,9 @@ export PATH="$PATH:/snap/bin"
 
 # darwin (macOS)
 
+# agent-browser 使用本机 Chrome，避免额外下载浏览器
+export AGENT_BROWSER_EXECUTABLE_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+
 # brew 镜像
 export HOMEBREW_CORE_GIT_REMOTE="https://mirrors.ustc.edu.cn/homebrew-core.git"
 export HOMEBREW_BREW_GIT_REMOTE="https://mirrors.ustc.edu.cn/brew.git"
@@ -264,4 +267,3 @@ eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
 # other operating system
 
 {{- end }}
-
