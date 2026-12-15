@@ -1,5 +1,6 @@
 [tools]
 "cargo:zootree" = "latest"
+claude = "latest"
 gh = "latest"
 go = "latest"
 herdr = "latest"
@@ -9,6 +10,8 @@ node = "24"
 "npm:commitizen" = "latest"
 "npm:yarn" = "1"
 pnpm = "latest"
+python = "3.12.13"
+rust = "1.95.0"
 
 [env]
 PNPM_HOME = "{{env.HOME}}/.local/share/pnpm"
